@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Sample hostel 2 exterior">
+  <rect width="800" height="520" fill="#0D4F5C"/>
+  <rect y="390" width="800" height="130" fill="#F1F5F9"/>
+  <rect x="165" y="120" width="470" height="280" rx="8" fill="#FFFFFF" stroke="#0F2B46" stroke-width="4"/>
+  <rect x="150" y="102" width="500" height="24" rx="4" fill="#D4A017"/>
+  <g fill="#E0F2FE" stroke="#0F2B46" stroke-width="3">
+    <rect x="200" y="155" width="70" height="55" rx="4"/>
+    <rect x="365" y="155" width="70" height="55" rx="4"/>
+    <rect x="530" y="155" width="70" height="55" rx="4"/>
+    <rect x="200" y="245" width="70" height="55" rx="4"/>
+    <rect x="530" y="245" width="70" height="55" rx="4"/>
+  </g>
+  <rect x="355" y="265" width="90" height="135" rx="4" fill="#0F2B46"/>
+  <rect x="24" y="24" width="230" height="36" rx="18" fill="#D4A017"/>
+  <text x="139" y="47" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0F2B46" text-anchor="middle">SAMPLE PHOTO · EXTERIOR</text>
+  <text x="400" y="455" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0F2B46" text-anchor="middle">Khyber Scholars Lodge (Sample Data)</text>
+  <text x="400" y="485" font-family="system-ui, sans-serif" font-size="15" fill="#475569" text-anchor="middle">Kohat Road / Miryan Chowk · Bannu City</text>
+</svg>

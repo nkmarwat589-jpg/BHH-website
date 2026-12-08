@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Sample hostel 2 common lounge">
+  <rect width="800" height="520" fill="#F8FAFC"/>
+  <rect x="90" y="95" width="620" height="280" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <!-- TV Screen -->
+  <rect x="290" y="130" width="220" height="120" rx="6" fill="#0F2B46" stroke="#0D4F5C" stroke-width="5"/>
+  <text x="400" y="196" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#D4A017" text-anchor="middle">COMMON LOUNGE + DSL</text>
+  <!-- Seating -->
+  <rect x="150" y="285" width="210" height="55" rx="8" fill="#0D4F5C"/>
+  <rect x="440" y="285" width="210" height="55" rx="8" fill="#0D4F5C"/>
+  <rect x="24" y="24" width="230" height="36" rx="18" fill="#D4A017"/>
+  <text x="139" y="47" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0F2B46" text-anchor="middle">SAMPLE PHOTO · COMMON</text>
+  <text x="400" y="440" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0F2B46" text-anchor="middle">Common Lounge, Tea Corner &amp; Generator</text>
+  <text x="400" y="470" font-family="system-ui, sans-serif" font-size="15" fill="#475569" text-anchor="middle">6 Hours Daily Power Backup · Shared Kitchen Corner</text>
+</svg>

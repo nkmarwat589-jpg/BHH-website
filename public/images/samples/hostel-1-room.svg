@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Sample student room">
+  <rect width="800" height="520" fill="#F8FAFC"/>
+  <rect x="0" y="360" width="800" height="160" fill="#E2E8F0"/>
+  <rect x="80" y="90" width="640" height="270" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <!-- Window -->
+  <rect x="310" y="120" width="180" height="110" rx="4" fill="#E0F2FE" stroke="#0D4F5C" stroke-width="4"/>
+  <line x1="400" y1="120" x2="400" y2="230" stroke="#0D4F5C" stroke-width="3"/>
+  <!-- Two Beds -->
+  <rect x="115" y="275" width="190" height="75" rx="6" fill="#0F2B46"/>
+  <rect x="125" y="255" width="170" height="28" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="130" y="246" width="46" height="14" rx="4" fill="#D4A017"/>
+  <rect x="495" y="275" width="190" height="75" rx="6" fill="#0F2B46"/>
+  <rect x="505" y="255" width="170" height="28" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="624" y="246" width="46" height="14" rx="4" fill="#D4A017"/>
+  <!-- Study Desk -->
+  <rect x="345" y="280" width="110" height="14" rx="2" fill="#0D4F5C"/>
+  <rect x="355" y="294" width="10" height="56" fill="#0D4F5C"/>
+  <rect x="435" y="294" width="10" height="56" fill="#0D4F5C"/>
+  <rect x="24" y="24" width="210" height="36" rx="18" fill="#D4A017"/>
+  <text x="129" y="47" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0F2B46" text-anchor="middle">SAMPLE PHOTO · ROOM</text>
+  <text x="400" y="438" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0F2B46" text-anchor="middle">Furnished 2 &amp; 3-Seater Study Room</text>
+  <text x="400" y="468" font-family="system-ui, sans-serif" font-size="15" fill="#475569" text-anchor="middle">Beds, Mattresses, Cupboards &amp; Study Table</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Sample hostel 2 room">
+  <rect width="800" height="520" fill="#F1F5F9"/>
+  <rect x="90" y="100" width="620" height="270" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <rect x="130" y="265" width="160" height="75" rx="6" fill="#0D4F5C"/>
+  <rect x="138" y="247" width="144" height="26" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="320" y="265" width="160" height="75" rx="6" fill="#0D4F5C"/>
+  <rect x="328" y="247" width="144" height="26" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="510" y="265" width="160" height="75" rx="6" fill="#0D4F5C"/>
+  <rect x="518" y="247" width="144" height="26" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="24" y="24" width="210" height="36" rx="18" fill="#D4A017"/>
+  <text x="129" y="47" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0F2B46" text-anchor="middle">SAMPLE PHOTO · ROOM</text>
+  <text x="400" y="440" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0F2B46" text-anchor="middle">Budget 3 &amp; 4-Seater Student Rooms</text>
+  <text x="400" y="470" font-family="system-ui, sans-serif" font-size="15" fill="#475569" text-anchor="middle">From Rs. 3,000 / month · Ideal for Coaching &amp; College Students</text>
+</svg>
